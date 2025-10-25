@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Murilos - O Plantão do Murilão</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .hero-header {
+            background-color: #343a40;
+            color: white;
+            padding: 4rem 2rem;
+            margin-bottom: 2rem;
+            border-radius: 0.3rem;
+        }
+        .hero-header h1 {
+            font-weight: 700;
+        }
+        .card-title {
+            color: #0d6efd; /* Azul do Bootstrap */
+            font-weight: bold;
+        }
+        .card {
+            transition: transform 0.2s ease-in-out;
+        }
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .footer {
+            background-color: #343a40;
+            color: white;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-newspaper"></i>
+                Portal Murilos
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Flagras</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Editoriais</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container text-center my-5">
+        <div class="hero-header">
+            <h1 class="display-4">O Plantão do Murilão</h1>
+            <p class="lead">Todas as últimas façanhas, gafes e momentos épicos de Murilo, 24 horas por dia.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 class="mb-4 text-center border-bottom pb-2">🚨 ÚLTIMAS NOTÍCIAS 🚨</h2>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">URGENTE: Murilo Cai na Rua e Está Internado</h5>
+                        <p class="card-text">Fontes confirmam que Murilo tropeçou no próprio cadarço e agora está em observação. Testemunhas dizem que ele "caiu em câmera lenta".</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 5 minutos</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">CAOS: Murilo é Visto Comprando Pão Sonâmbulo</h5>
+                        <p class="card-text">Moradores do bairro relatam ter visto Murilo na padaria às 3 da manhã, de pijama, pedindo "dois pães de alho". Ele nega o ocorrido e diz que era "um sósia".</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 45 minutos</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">ECONOMIA: Murilo Acha Moeda de R$ 1 e PIB Dispara</h5>
+                        <p class="card-text">Após encontrar uma moeda perdida no sofá, o poder de compra de Murilo aumentou em 200%. Especialistas analisam o impacto no mercado de balas.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 2 horas</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">EXCLUSIVO: Murilo Promete Começar a Dieta "Amanhã"</h5>
+                        <p class="card-text">Pelo 15º dia consecutivo, Murilo reafirma seu compromisso com a vida fitness, mas fontes indicam que um pedido de pizza já está a caminho.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 3 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Murilo Tenta Cozinhar Macarrão e Causa Incidente</h5>
+                        <p class="card-text">O Corpo de Bombeiros foi chamado após Murilo confundir o escorredor de macarrão com uma peneira de suco. O macarrão foi perdido, mas a pia está "al dente".</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 3 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Mistério: Quem Comeu o Último Pedaço de Bolo?</h5>
+                        <p class="card-text">Murilo é o principal suspeito no caso do "Bolo Desaparecido". Ele alega inocência, mas foi visto com farelo de chocolate no canto da boca.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 4 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Murilo Declara Guerra contra Perilongo e Perde</h5>
+                        <p class="card-text">Após uma noite inteira de batalha, Murilo se rende. O placar: Perilongo: 15 picadas. Murilo: 0. Ele agora tenta um acordo de paz.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 5 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Flagra: Murilo Dança Sozinho ao Som de Wando</h5>
+                        <p class="card-text">Nossa reportagem flagrou Murilo usando uma meia como microfone enquanto performava "Fogo e Paixão" para o espelho. A performance foi "intensa".</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 6 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Murilo Passa 4 Horas na Netflix e Acaba Dormindo</h5>
+                        <p class="card-text">O "Paradoxo de Murilo": após analisar 78 sinopses e 12 trailers, Murilo não escolheu nenhum filme e adormeceu no sofá. "Muita opção", alega.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 7 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">"Foi o Cachorro", Diz Murilo Após Barulho</h5>
+                        <p class="card-text">Um barulho alto de algo quebrando foi ouvido na cozinha. Murilo rapidamente culpou o cachorro, que, segundo fontes, estava dormindo na sala.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 8 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Análise: A Saga de Murilo Para Estacionar</h5>
+                        <p class="card-text">Foram necessárias 7 manobras, duas buzinadas e suor frio para estacionar em uma vaga onde cabiam dois carros. "O espaço era apertado", disse.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 9 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Murilo Promete Ler um Livro Inteiro; Amigos Duvidam</h5>
+                        <p class="card-text">Murilo comprou um livro de 300 páginas e prometeu terminá-lo este mês. No momento, ele está na página 4 há três dias. Amigos fazem apostas.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 10 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">CIÊNCIA: Murilo Reclama do Frio com 25°C</h5>
+                        <p class="card-text">Estudo de caso revela que a temperatura corporal de Murilo entra em modo de hibernação assim que o termômetro baixa de 26°C. Ele já foi visto de moletom.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 11 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Murilo Manda "Bom Dia" com Imagem de Florzinha</h5>
+                        <p class="card-text">O grupo de amigos foi surpreendido hoje por uma imagem em baixa resolução de um gatinho e uma rosa, enviada por Murilo. "Achei fofo", explicou ele.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 12 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">FIM DA ERA: Murilo Finalmente Lava a Louça</h5>
+                        <p class="card-text">Após 3 dias de negociações e uma leve ameaça biológica, a pilha de louça na pia foi derrotada. "Não estava tão sujo", minimizou Murilo.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 13 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">"É Apenas uma Fase", Diz Mãe de Murilo</h5>
+                        <p class="card-text">Sobre o novo penteado de Murilo, sua mãe se mantém otimista e acredita que "logo passa". Amigos comparam o corte a um "abacaxi moderno".</pos>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 14 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Murilo Tenta Fazer Piada e Causa Silêncio</h5>
+                        <p class="card-text">O que era para ser a piada do século resultou em 15 segundos de silêncio constrangedor e olhares confusos. "Vocês que não entenderam a referência", disse.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 15 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">POLÊMICA: Murilo Afirma que Ketchup na Pizza é Bom</h5>
+                        <p class="card-text">Declaração controversa de Murilo divide opiniões e causa racha no grupo. "É pra dar uma umidade", defende ele, sob fortes vaias.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 16 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Murilo Pede "Só um Pedaço" e Come Metade</h5>
+                        <p class="card-text">O clássico golpe foi aplicado novamente. O "só um pedacinho" do lanche do amigo evoluiu para metade do sanduíche. "Eu estava com fome", confessou.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 17 horas</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">ÚLTIMA HORA: Murilo Começa a Academia "Semana Que Vem"</h5>
+                        <p class="card-text">O projeto fitness, anteriormente agendado para "segunda-feira", foi adiado. A nova data oficial é "na próxima semana, sem falta".</button>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Publicado há 18 horas</small>
+                    </div>
+                </div>
+            </div>
+
+
+        </div> </div> <footer class="footer text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Portal Murilos. Todos os direitos (e memes) reservados.</p>
+            <p><small>Um site dedicado ao ícone, à lenda: Murilo.</small></p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
